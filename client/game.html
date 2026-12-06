@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A daily puzzle expedition. Recover runes from three rooms, reshape the vault with your tools, and return to your workshop.">
+<title>Runeworks · Daily Vault</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="meta.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<div class="frame">
+<header class="top"><div class="wordmark"><span class="seal" aria-hidden="true">✧</span> <strong>RUNEWORKS</strong></div><nav aria-label="Workshop"><button id="workshop">Workshop</button><button id="council">Council</button><button id="archive">Insight log</button></nav><div class="balance"><span aria-hidden="true">✧</span> <b id="balance">0</b> Insight</div></header>
+<main>
+<div class="mast"><div><div class="eyebrow">THE DAILY EXPEDITION</div><h1>The Daily Vault</h1></div><div class="date" id="date"></div></div>
+<div class="layout">
+<section class="play" aria-label="Daily Vault board">
+<div class="strip"><span id="room">Chamber 1 / 3</span><div class="progress" aria-hidden="true"><i></i><i></i><i></i></div><span id="steps">Preview</span></div>
+<div class="board" id="board" aria-label="Puzzle board"></div>
+<div class="legend"><span><b class="gold">◆</b> Rune</span><span><b class="mint">◎</b> Gate</span><span><b class="red">✶</b> Fracture</span><span><b class="mint">●</b> You</span></div>
+</section>
+<aside class="side">
+<section class="panel" id="expedition"></section>
+<section class="panel compact"><div class="eyebrow">WORKSHOP RECORD</div><div class="record"><div><b id="runs">0</b><span>Expeditions</span></div><div><b id="wins">0</b><span>Vaults cleared</span></div></div></section>
+</aside>
+</div>
+<div class="foot"><span>Same vault for everyone. New rooms at midnight UTC.</span><span>Click adjacent tiles or use arrow keys.</span></div>
+</main>
+</div>
+<dialog id="modal" aria-labelledby="modal-title"><header><h2 id="modal-title"></h2><button id="dismiss" aria-label="Close">×</button></header><div id="modal-body"></div></dialog>
+</body>
+</html>

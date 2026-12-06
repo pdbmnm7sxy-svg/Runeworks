@@ -1,0 +1,17 @@
+{
+  "name": "runeworks-daily",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "playtest": "npm run build && devvit playtest",
+    "upload": "npm run build && devvit upload"
+  },
+  "devDependencies": {
+    "@devvit/web": "0.15.4",
+    "devvit": "0.15.4",
+    "esbuild": "0.28.2"
+  }
+}

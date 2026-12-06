@@ -6,7 +6,7 @@ Runeworks is a daily puzzle roguelite for Reddit. It runs as HTML, CSS and JavaS
 
 [Open Runeworks](https://runeworks-daily-vault.greymangrove.chatgpt.site) and choose **Prepare expedition**.
 
-Collect each rune and reach the gate before your steps run out. Use your Tool to change the board, select a boon between rooms, and spend Insight in the Workshop after the run.
+Collect each rune and reach the gate before your steps run out. Use your Tool to change the board, select a boon between rooms, and spend Insight in the Workshop after the run
 
 To run locally, serve the `client` directory with a static server and open `game.html`. For example, run `python3 -m http.server 8000 --directory client`, then open `http://localhost:8000/game.html`.
 
